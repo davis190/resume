@@ -12,35 +12,41 @@ Milwaukee, WI\
 clayton@claytondavis.dev\
 https://resume.claytondavis.dev\
 
+## Executive Profile {.divider}
+
+Cloud and AI delivery leader with 12+ years building and scaling high-performing consulting teams. Trusted by enterprise clients to modernize legacy platforms, accelerate product delivery, and improve engineering execution through cloud-native architecture, DevOps, and pragmatic AI adoption.
+
 ## Experience {.divider}
 
-### Senior Practice Leader of Software and AI-Powered Development &mdash; Caylent
+### Senior Practice Leader of Software, ML, and AI &mdash; Caylent
 
 #### May 2021 - Present
 
-- Up level the team on AI-powered delivery in order to deliver more to customer faster
-- Manage a practice of over 140 people to staff and deliver successful client outcomes on projects
-- Act as the escalation point for projects for my team and within the Cloud Native Application practice
-- Recruit top talent for the Cloud Native Application practice
-- Aid the sales team in selling Cloud Native Application projects and pods
+- Progressed through Technical Delivery Manager and Director leadership roles before assuming current practice leadership scope
+- Lead software and AI-powered delivery strategy for a 220+ person cloud-native consulting practice
+- Partner with delivery leaders to improve execution quality, staffing efficiency, and client outcomes across active engagements
+- Serve as executive escalation point for critical delivery risks and guide projects back to predictable outcomes
+- Build and mentor leadership talent while recruiting high-performing engineers, architects, and managers
+- Support go-to-market and pre-sales motions for application modernization and AI-enabled delivery offerings
 
 ### Lead Solutions Architect &mdash; Onica
 
 #### Aug 2016 - May 2021
 
-- Migrate customers to the cloud following an agile methodology
-- Communicate effectively with customers to determine scope and meet timelines
-- Develop cloud native solutions for customers as they migrate legacy applications to the cloud
-- Lead a team of engineers and ensure alignment with customer deliverables every sprint
+- Led complex AWS migration and modernization programs from architecture through production delivery
+- Translated business requirements into executable backlogs, delivery plans, and cloud reference architectures
+- Built cloud-native platforms and CI/CD patterns that accelerated customer delivery velocity
+- Directed cross-functional engineering teams and maintained sprint-by-sprint alignment with stakeholder priorities
+- Trained customer teams on AWS operating models, platform ownership, and long-term cloud governance
 
 ### Micro-Services Lead Analyst &mdash; GE Healthcare
 
 #### July 2013 - August 2016
 
-- Dev ops team responsible for requirements, developing ,deploying and supporting micro services
-- Lead platform development dealing with new technologies (Docker, AWS, Verizon cloud, Jenkins)
-- Developed nodeJS APIs on top of Oracle ERPs using SQL, PLSQL, and Oracle Package
-- IT Leadership program – four unique jobs over the course of two years ranging from project management to enterprise IT
+- Led microservices and DevOps delivery across requirements, implementation, deployment, and support
+- Drove early platform adoption of Docker, AWS, Jenkins, and cloud-first engineering practices
+- Built Node.js APIs over Oracle ERP systems using SQL, PL/SQL, and Oracle packages
+- Completed GE's IT Leadership Program with four rotational roles across project leadership and enterprise technology
 
 ## Certifications {.divider}
 
@@ -70,19 +76,19 @@ https://resume.claytondavis.dev\
 
 ### {.col .left}
 
-Networking\
-Security\
-SQL\
-Database Design\
+Cloud Architecture\
+Application Modernization\
+Networking & Security\
+SQL & Data Modeling\
 Web Development
 
 ### {.col .center}
 
-Scripting\
-CICD\
-Cloud Native\
+AI-Powered Delivery\
+DevOps & CI/CD\
+Cloud-Native Engineering\
 AWS CDK\
-Architecture
+Technical Leadership
 
 ### {.col .right}
 
@@ -90,4 +96,4 @@ Docker\
 AWS\
 Automation\
 Terraform\
-Cloudformation
+CloudFormation
