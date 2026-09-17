@@ -14,16 +14,19 @@ https://resume.claytondavis.dev\
 
 ## Executive Profile {.divider}
 
-Cloud and AI delivery leader with 12+ years building and scaling high-performing consulting teams. Trusted by enterprise clients to modernize legacy platforms, accelerate product delivery, and improve engineering execution through cloud-native architecture, DevOps, and pragmatic AI adoption.
+AI and cloud delivery executive with 12+ years building and scaling high-performing consulting organizations. Grew a software, ML, and AI practice from the ground up to 230+ people and $80M+ in annual run-rate revenue over 4.5 years. Trusted by enterprise clients and C-suite stakeholders to modernize legacy platforms, scale generative AI adoption, and improve engineering execution through cloud-native architecture, DevOps, and pragmatic AI strategy.
 
 ## Experience {.divider}
 
-### Senior Practice Leader of Software, ML, and AI &mdash; Caylent
+### Senior Practice Leader of AI, ML, and App Dev &mdash; Caylent
 
 #### May 2021 - Present
 
+- Grew the practice from inception to 230+ people and $80M+ in annual run-rate revenue over 4.5 years, spanning application modernization, machine learning, and generative AI delivery
+- Drove org-wide adoption of agentic SDLC practices, standardizing AI tooling and workflows across all delivery teams
+- Built and published reusable AI skills and plugins that accelerated delivery and enforced quality standards across the practice
 - Progressed through Technical Delivery Manager and Director leadership roles before assuming current practice leadership scope
-- Lead software and AI-powered delivery strategy for a 220+ person cloud-native consulting practice
+- Lead software and AI-powered delivery strategy for the practice, including generative AI and agentic AI service offerings
 - Partner with delivery leaders to improve execution quality, staffing efficiency, and client outcomes across active engagements
 - Serve as executive escalation point for critical delivery risks and guide projects back to predictable outcomes
 - Build and mentor leadership talent while recruiting high-performing engineers, architects, and managers
@@ -50,6 +53,10 @@ Cloud and AI delivery leader with 12+ years building and scaling high-performing
 
 ## Certifications {.divider}
 
+- Claude Certified Architect – Professional (Anthropic)
+- Claude Certified Developer – Foundations (Anthropic)
+- Claude Certified Architect – Foundations (Anthropic)
+- Claude Certified Associate – Foundations (Anthropic)
 - AWS Certified Security - Specialty
 - AWS Certified Solutions Architect – Professional
 - AWS Certified DevOps – Professional
@@ -58,7 +65,6 @@ Cloud and AI delivery leader with 12+ years building and scaling high-performing
 - AWS Certified Solutions Architect – Associate
 - Microsoft Certified: Azure Fundamentals
 - VMware Certified Professional 5 (VCP5) – Expired
-- Cisco Certified Networking Associate (CCNA) – Expired
 
 ## Education {.divider}
 
@@ -78,22 +84,22 @@ Cloud and AI delivery leader with 12+ years building and scaling high-performing
 
 Cloud Architecture\
 Application Modernization\
-Networking & Security\
+Data & ML Platforms\
 SQL & Data Modeling\
-Web Development
+AI Governance & Adoption
 
 ### {.col .center}
 
-AI-Powered Delivery\
-DevOps & CI/CD\
-Cloud-Native Engineering\
-AWS CDK\
-Technical Leadership
+Generative AI & LLM Strategy\
+Agentic SDLC\
+Agentic AI Systems\
+Technical Leadership\
+Executive Stakeholder Management
 
 ### {.col .right}
 
-Docker\
-AWS\
-Automation\
-Terraform\
-CloudFormation
+DevOps & CI/CD\
+Cloud-Native Engineering (AWS/Azure/GCP)\
+Terraform & CloudFormation\
+Docker & Automation\
+Practice & Revenue Growth
