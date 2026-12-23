@@ -7,17 +7,15 @@ env:
 phases:
   install:
     runtime-versions:
-      nodejs: 12
-      python: 3.7
+      nodejs: 26
     commands:
-      - pip install --user aws-sam-cli
-      - USER_BASE_PATH=$(python -m site --user-base)
-      - export PATH=$PATH:$USER_BASE_PATH/bin
+      ## system libraries headless Chrome needs (Puppeteer downloads Chrome itself)
+      - dnf install -y -q nss atk at-spi2-atk cups-libs libdrm libxkbcommon libXcomposite libXdamage libXrandr mesa-libgbm pango alsa-lib
       ## pandoc
       - wget https://github.com/jgm/pandoc/releases/download/2.14.0.1/pandoc-2.14.0.1-linux-amd64.tar.gz
       - tar -xvf pandoc-2.14.0.1-linux-amd64.tar.gz
-      ## pantomjs
-      - npm install phantomjs
+      ## puppeteer (PDF rendering)
+      - npm ci
   pre_build:
     commands:
       - chmod +x create-or-update-stack.sh
@@ -26,8 +24,8 @@ phases:
     commands:
       - BUCKET=$(aws cloudformation describe-stacks --stack-name $STACK_NAME --region us-east-1 --query "Stacks[].Outputs[?OutputKey=='Bucket'].OutputValue" --output text)
       - pandoc-2.14.0.1/bin/pandoc --section-divs -s resume/resume.md -H resume/header.html -H resume/styles.html -o resume/resume.html
-      - mkdir html/pdf
-      - node_modules/.bin/phantomjs bin/rasterize.js resume/resume.html html/pdf/resume.pdf 0.6
+      - mkdir -p html/pdf
+      - npm run pdf
       - aws s3 sync html/ s3://${BUCKET}/
   post_build:
     commands:

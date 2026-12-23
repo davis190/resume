@@ -1,0 +1,14 @@
+{
+  "name": "resume",
+  "private": true,
+  "description": "Builds the resume site and PDF",
+  "scripts": {
+    "pdf": "node bin/rasterize.js resume/resume.html html/pdf/resume.pdf 0.75"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "puppeteer": "26.3.0"
+  }
+}
